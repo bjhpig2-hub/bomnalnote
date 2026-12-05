@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>글 | 봄날노트</title>
+<meta name="description" content="스타크래프트 입문 가이드와 CPI·금리·달러 지수 등 경제 지표 읽는 법을 쉽게 정리한 봄날노트의 글 모음.">
+<link rel="canonical" href="https://bomnalnote.com/notes/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0d0c10">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0c10'/%3E%3Cg fill='%23ee6f8f'%3E%3Ccircle cx='32' cy='20' r='11'/%3E%3Ccircle cx='32' cy='20' r='11' transform='rotate(72 32 33)'/%3E%3Ccircle cx='32' cy='20' r='11' transform='rotate(144 32 33)'/%3E%3Ccircle cx='32' cy='20' r='11' transform='rotate(216 32 33)'/%3E%3Ccircle cx='32' cy='20' r='11' transform='rotate(288 32 33)'/%3E%3C/g%3E%3Ccircle cx='32' cy='33' r='5' fill='%23ffd98a'/%3E%3C/svg%3E">
+<meta property="og:type" content="website"><meta property="og:site_name" content="봄날노트">
+<meta property="og:title" content="글 | 봄날노트"><meta property="og:description" content="스타크래프트 입문 가이드와 CPI·금리·달러 지수 등 경제 지표 읽는 법을 쉽게 정리한 봄날노트의 글 모음.">
+<meta property="og:url" content="https://bomnalnote.com/notes/"><meta property="og:image" content="https://bomnalnote.com/og.png"><meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0d0c10;--bg2:#141218;--line:#25222b;--ink:#f3eee9;--mut:#a59d96;--pink:#f08aa6;--gold:#ffd98a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.85 "Noto Sans KR","Noto Sans",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip}
+h1,h2,h3{font-family:"Gowun Batang","Noto Serif",serif;font-weight:700;line-height:1.25;margin:0;text-wrap:balance}
+a{color:var(--pink);text-underline-offset:3px}a:focus-visible{outline:2px solid var(--pink);outline-offset:3px;border-radius:4px}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(5vw,16px)}
+header.top{position:sticky;top:0;z-index:10;background:rgba(13,12,16,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header.top .in{max-width:1120px;margin:0 auto;padding:0 max(5vw,16px);display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:"Gowun Batang",serif;font-weight:700;font-size:19px}
+.logo svg{width:24px;height:24px}
+header nav{display:flex;gap:18px;font-size:15px}header nav a{color:var(--mut);text-decoration:none}header nav a:hover{color:var(--ink)}
+@media(max-width:560px){header nav a.hide{display:none}}
+.crumb{font-size:14px;color:var(--mut);margin:34px 0 12px}.crumb a{color:var(--mut)}
+.cat{display:inline-block;font-size:13px;color:var(--pink);border:1px solid #4a2a35;border-radius:999px;padding:2px 12px;margin-bottom:14px}
+article h1{font-size:clamp(30px,5vw,42px)}
+.meta{color:var(--mut);font-size:14px;margin:14px 0 26px;display:flex;gap:14px;flex-wrap:wrap}
+.lead{font-size:18.5px;color:#ddd5ce}
+.toc{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:26px 0 8px;font-size:15px}
+.toc b{display:block;margin-bottom:6px;color:var(--mut);font-weight:500}.toc ol{margin:0;padding-left:1.2em}.toc a{color:var(--ink);text-decoration:none}.toc a:hover{color:var(--pink)}
+article h2{font-size:clamp(23px,3.2vw,28px);margin:44px 0 14px;scroll-margin-top:80px}
+article p{margin:0 0 16px}article ul,article ol{margin:0 0 18px;padding-left:1.3em}article li{margin:6px 0}
+article b{color:#fff}
+.tbl{overflow-x:auto;margin:6px 0 20px;border:1px solid var(--line);border-radius:12px}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--bg2);color:var(--mut);font-weight:500}tr:last-child td{border-bottom:0}
+.tip{background:linear-gradient(135deg,#2a1820,#17131a);border:1px solid #4a2a35;border-radius:14px;padding:16px 20px;margin:28px 0}
+.rel{border-top:1px solid var(--line);margin-top:40px;padding-top:24px}.rel h2{margin-top:0;font-size:22px}
+.rel ul{list-style:none;padding:0}.rel li{margin:10px 0}
+.list{display:grid;gap:14px;margin:26px 0 40px}
+.card{display:block;background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:20px 22px;text-decoration:none;color:var(--ink);transition:border-color .15s}
+.card:hover{border-color:#4a2a35}.card h2{font-size:22px;margin:6px 0 8px}.card p{margin:0;color:var(--mut);font-size:15.5px}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 44px;font-size:14px;color:var(--mut)}
+footer .in{max-width:1120px;margin:0 auto;padding:0 max(5vw,16px);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}footer a{color:var(--mut);text-decoration:none}footer a:hover{color:var(--ink)}
+</style>
+</head>
+<body>
+<header class="top"><div class="in"><a class="logo" href="../"><svg viewBox="0 0 64 64" aria-hidden="true"><g fill="#ee6f8f"><circle cx="32" cy="20" r="11"/><circle cx="32" cy="20" r="11" transform="rotate(72 32 33)"/><circle cx="32" cy="20" r="11" transform="rotate(144 32 33)"/><circle cx="32" cy="20" r="11" transform="rotate(216 32 33)"/><circle cx="32" cy="20" r="11" transform="rotate(288 32 33)"/></g><circle cx="32" cy="33" r="5" fill="#ffd98a"/><circle cx="32" cy="33" r="2.4" fill="#9c2f4a"/></svg><span>봄날노트</span></a>
+<nav><a class="hide" href="../about.html">소개</a><a class="hide" href="../#notes">노트</a><a href="../notes/">글</a><a href="../#contact">문의</a></nav></div></header>
+<main class="wrap"><nav class="crumb"><a href="../">봄날노트</a> › 글</nav>
+<h1 style="font-size:clamp(32px,5vw,44px)">글</h1>
+<p class="lead" style="color:var(--mut);margin-top:14px">스타크래프트 입문과 경제 지표 읽는 법을 처음 보는 사람 눈높이에서 정리한 글입니다. 숫자가 바뀌는 최신 지표는 <a href="https://market.bomnalnote.com">글로벌 마켓 한눈에</a>, 빌드 순서는 <a href="https://sc.bomnalnote.com">스타크래프트 빌드 도감</a>에서 볼 수 있습니다.</p>
+<div class="list"><a class="card" href="starcraft-race-guide.html"><span class="cat">스타크래프트</span><h2>스타크래프트 처음 시작한다면: 테란·저그·프로토스, 어떤 종족부터?</h2><p>브루드워(리마스터)를 처음 시작하는 사람을 위해 세 종족의 성격, 장단점, 어울리는 사람, 처음 2주 연습 루틴을 정리했습니다.</p></a><a class="card" href="build-order-basics.html"><span class="cat">스타크래프트</span><h2>빌드 오더 읽는 법: &#x27;12 해처리&#x27;는 무슨 뜻일까</h2><p>스타크래프트 빌드 오더에 나오는 숫자와 기호를 읽는 법, 빌드를 바꿔야 할 때, 초보가 자주 하는 실수와 연습 방법을 정리했습니다.</p></a><a class="card" href="cpi-guide.html"><span class="cat">경제 지표</span><h2>CPI(소비자물가지수) 발표 날 세계 증시가 출렁이는 이유</h2><p>미국 CPI가 무엇인지, 헤드라인과 근원 CPI의 차이, 전년 대비와 전월 대비, 예상치가 중요한 이유와 발표 날 체크리스트를 정리했습니다.</p></a><a class="card" href="rates-guide.html"><span class="cat">경제 지표</span><h2>기준금리와 국채금리, 뭐가 다를까: 초보를 위한 금리 읽는 법</h2><p>중앙은행이 정하는 기준금리와 시장이 정하는 국채금리의 차이, 2년물과 10년물, 장단기 금리 역전의 의미, 주식과의 관계를 쉽게 정리했습니다.</p></a><a class="card" href="dollar-index-guide.html"><span class="cat">경제 지표</span><h2>달러 지수(DXY)로 보는 세계 돈의 흐름</h2><p>달러 지수가 무엇이고 어떤 통화로 계산되는지, 달러가 강해지고 약해지는 이유, 신흥국과 원자재에 미치는 영향, 내 나라 환율 읽는 법을 정리했습니다.</p></a></div></main>
+<footer><div class="in"><nav><a href="../about.html">소개</a><a href="../notes/">글</a><a href="../#contact">문의</a><a href="../privacy.html">개인정보처리방침</a><a href="../terms.html">이용약관</a></nav><span>© 2026 봄날노트</span></div></footer>
+</body>
+</html>

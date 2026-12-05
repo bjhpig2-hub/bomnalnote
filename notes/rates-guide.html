@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>기준금리와 국채금리, 뭐가 다를까: 초보를 위한 금리 읽는 법 | 봄날노트</title>
+<meta name="description" content="중앙은행이 정하는 기준금리와 시장이 정하는 국채금리의 차이, 2년물과 10년물, 장단기 금리 역전의 의미, 주식과의 관계를 쉽게 정리했습니다.">
+<link rel="canonical" href="https://bomnalnote.com/notes/rates-guide.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0d0c10">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0c10'/%3E%3Cg fill='%23ee6f8f'%3E%3Ccircle cx='32' cy='20' r='11'/%3E%3Ccircle cx='32' cy='20' r='11' transform='rotate(72 32 33)'/%3E%3Ccircle cx='32' cy='20' r='11' transform='rotate(144 32 33)'/%3E%3Ccircle cx='32' cy='20' r='11' transform='rotate(216 32 33)'/%3E%3Ccircle cx='32' cy='20' r='11' transform='rotate(288 32 33)'/%3E%3C/g%3E%3Ccircle cx='32' cy='33' r='5' fill='%23ffd98a'/%3E%3C/svg%3E">
+<meta property="og:type" content="article"><meta property="og:site_name" content="봄날노트">
+<meta property="og:title" content="기준금리와 국채금리, 뭐가 다를까: 초보를 위한 금리 읽는 법 | 봄날노트"><meta property="og:description" content="중앙은행이 정하는 기준금리와 시장이 정하는 국채금리의 차이, 2년물과 10년물, 장단기 금리 역전의 의미, 주식과의 관계를 쉽게 정리했습니다.">
+<meta property="og:url" content="https://bomnalnote.com/notes/rates-guide.html"><meta property="og:image" content="https://bomnalnote.com/og.png"><meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "기준금리와 국채금리, 뭐가 다를까: 초보를 위한 금리 읽는 법", "description": "중앙은행이 정하는 기준금리와 시장이 정하는 국채금리의 차이, 2년물과 10년물, 장단기 금리 역전의 의미, 주식과의 관계를 쉽게 정리했습니다.", "inLanguage": "ko", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "mainEntityOfPage": "https://bomnalnote.com/notes/rates-guide.html", "image": "https://bomnalnote.com/og.png", "author": {"@type": "Organization", "name": "봄날노트", "url": "https://bomnalnote.com/"}, "publisher": {"@type": "Organization", "name": "봄날노트", "url": "https://bomnalnote.com/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "봄날노트", "item": "https://bomnalnote.com/"}, {"@type": "ListItem", "position": 2, "name": "글", "item": "https://bomnalnote.com/notes/"}, {"@type": "ListItem", "position": 3, "name": "기준금리와 국채금리, 뭐가 다를까: 초보를 위한 금리 읽는 법", "item": "https://bomnalnote.com/notes/rates-guide.html"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0d0c10;--bg2:#141218;--line:#25222b;--ink:#f3eee9;--mut:#a59d96;--pink:#f08aa6;--gold:#ffd98a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.85 "Noto Sans KR","Noto Sans",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip}
+h1,h2,h3{font-family:"Gowun Batang","Noto Serif",serif;font-weight:700;line-height:1.25;margin:0;text-wrap:balance}
+a{color:var(--pink);text-underline-offset:3px}a:focus-visible{outline:2px solid var(--pink);outline-offset:3px;border-radius:4px}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(5vw,16px)}
+header.top{position:sticky;top:0;z-index:10;background:rgba(13,12,16,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header.top .in{max-width:1120px;margin:0 auto;padding:0 max(5vw,16px);display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:"Gowun Batang",serif;font-weight:700;font-size:19px}
+.logo svg{width:24px;height:24px}
+header nav{display:flex;gap:18px;font-size:15px}header nav a{color:var(--mut);text-decoration:none}header nav a:hover{color:var(--ink)}
+@media(max-width:560px){header nav a.hide{display:none}}
+.crumb{font-size:14px;color:var(--mut);margin:34px 0 12px}.crumb a{color:var(--mut)}
+.cat{display:inline-block;font-size:13px;color:var(--pink);border:1px solid #4a2a35;border-radius:999px;padding:2px 12px;margin-bottom:14px}
+article h1{font-size:clamp(30px,5vw,42px)}
+.meta{color:var(--mut);font-size:14px;margin:14px 0 26px;display:flex;gap:14px;flex-wrap:wrap}
+.lead{font-size:18.5px;color:#ddd5ce}
+.toc{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:26px 0 8px;font-size:15px}
+.toc b{display:block;margin-bottom:6px;color:var(--mut);font-weight:500}.toc ol{margin:0;padding-left:1.2em}.toc a{color:var(--ink);text-decoration:none}.toc a:hover{color:var(--pink)}
+article h2{font-size:clamp(23px,3.2vw,28px);margin:44px 0 14px;scroll-margin-top:80px}
+article p{margin:0 0 16px}article ul,article ol{margin:0 0 18px;padding-left:1.3em}article li{margin:6px 0}
+article b{color:#fff}
+.tbl{overflow-x:auto;margin:6px 0 20px;border:1px solid var(--line);border-radius:12px}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--bg2);color:var(--mut);font-weight:500}tr:last-child td{border-bottom:0}
+.tip{background:linear-gradient(135deg,#2a1820,#17131a);border:1px solid #4a2a35;border-radius:14px;padding:16px 20px;margin:28px 0}
+.rel{border-top:1px solid var(--line);margin-top:40px;padding-top:24px}.rel h2{margin-top:0;font-size:22px}
+.rel ul{list-style:none;padding:0}.rel li{margin:10px 0}
+.list{display:grid;gap:14px;margin:26px 0 40px}
+.card{display:block;background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:20px 22px;text-decoration:none;color:var(--ink);transition:border-color .15s}
+.card:hover{border-color:#4a2a35}.card h2{font-size:22px;margin:6px 0 8px}.card p{margin:0;color:var(--mut);font-size:15.5px}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 44px;font-size:14px;color:var(--mut)}
+footer .in{max-width:1120px;margin:0 auto;padding:0 max(5vw,16px);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}footer a{color:var(--mut);text-decoration:none}footer a:hover{color:var(--ink)}
+</style>
+</head>
+<body>
+<header class="top"><div class="in"><a class="logo" href="../"><svg viewBox="0 0 64 64" aria-hidden="true"><g fill="#ee6f8f"><circle cx="32" cy="20" r="11"/><circle cx="32" cy="20" r="11" transform="rotate(72 32 33)"/><circle cx="32" cy="20" r="11" transform="rotate(144 32 33)"/><circle cx="32" cy="20" r="11" transform="rotate(216 32 33)"/><circle cx="32" cy="20" r="11" transform="rotate(288 32 33)"/></g><circle cx="32" cy="33" r="5" fill="#ffd98a"/><circle cx="32" cy="33" r="2.4" fill="#9c2f4a"/></svg><span>봄날노트</span></a>
+<nav><a class="hide" href="../about.html">소개</a><a class="hide" href="../#notes">노트</a><a href="../notes/">글</a><a href="../#contact">문의</a></nav></div></header>
+<main class="wrap"><nav class="crumb" aria-label="현재 위치"><a href="../">봄날노트</a> › <a href="./">글</a> › 경제 지표</nav>
+<article><span class="cat">경제 지표</span><h1>기준금리와 국채금리, 뭐가 다를까: 초보를 위한 금리 읽는 법</h1>
+<div class="meta"><span>봄날노트</span><span>2026년 12월 5일</span><span>읽는 데 약 3분</span></div>
+<p class="lead">경제 뉴스에는 '연준이 금리를 동결했다'는 말과 '10년물 국채금리가 올랐다'는 말이 함께 나옵니다. 둘 다 금리인데 무엇이 다를까요? 이 차이를 알면 뉴스가 훨씬 쉽게 읽힙니다.</p>
+<nav class="toc" aria-label="목차"><b>목차</b><ol><li><a href="#s1">기준금리: 중앙은행이 정하는 돈의 기본 가격</a></li><li><a href="#s2">국채금리: 시장이 매일 정하는 금리</a></li><li><a href="#s3">2년물과 10년물은 무엇이 다를까</a></li><li><a href="#s4">장단기 금리 역전이란?</a></li><li><a href="#s5">금리와 주식은 어떤 관계일까</a></li><li><a href="#s6">금리 뉴스를 볼 때 체크할 것</a></li></ol></nav>
+<h2 id="s1">기준금리: 중앙은행이 정하는 돈의 기본 가격</h2><p>기준금리는 <b>중앙은행이 정책으로 정하는 금리</b>입니다. 미국은 연방준비제도(연준)의 연방공개시장위원회(FOMC)가 1년에 여덟 번 정례 회의를 열어 연방기금금리의 목표 범위를 정합니다. 예를 들어 '4.25~4.50%'처럼 범위로 발표됩니다. 은행끼리 하루 동안 돈을 빌릴 때 쓰는 금리의 목표이기 때문에, 대출 금리와 예금 금리가 이를 따라 움직입니다.</p><ul><li>물가가 너무 오르면: 기준금리를 올려 돈을 빌리기 어렵게 만들고 소비·투자를 식힘</li><li>경기가 식고 물가가 안정되면: 기준금리를 내려 경기를 살림</li><li>회의 결과와 함께 나오는 기자회견, 향후 전망도 시장에 큰 영향을 줌</li></ul><h2 id="s2">국채금리: 시장이 매일 정하는 금리</h2><p>국채금리는 정부가 빌린 돈에 붙는 이자율로, <b>채권 시장에서 사고팔리면서 매일 바뀝니다</b>. 채권 가격과 금리는 반대로 움직입니다. 채권을 사려는 사람이 많으면 가격이 오르고 금리는 내려가며, 팔려는 사람이 많으면 금리가 오릅니다. 기준금리가 '정해지는' 금리라면, 국채금리는 시장이 앞으로의 기준금리와 물가, 경기를 '예상하며' 움직이는 금리입니다.</p><h2 id="s3">2년물과 10년물은 무엇이 다를까</h2><div class="tbl"><table><thead><tr><th></th><th>2년물</th><th>10년물</th></tr></thead><tbody><tr><td>주로 반영하는 것</td><td>앞으로 1~2년의 기준금리 전망</td><td>장기 성장, 물가, 정부 부채에 대한 생각</td></tr><tr><td>잘 움직이는 때</td><td>연준 발언, 물가·고용 발표 직후</td><td>경기 전망, 재정 뉴스, 해외 자금 흐름</td></tr><tr><td>어디에 영향을 주나</td><td>단기 대출 금리, 달러</td><td>주택담보대출 금리, 주식의 가치 평가</td></tr></tbody></table></div><h2 id="s4">장단기 금리 역전이란?</h2><p>보통은 오래 빌릴수록 이자를 더 받기 때문에 10년물 금리가 2년물보다 높습니다. 그런데 가끔 <b>2년물이 10년물보다 높아지는</b> 때가 있습니다. 이를 장단기 금리 역전이라고 합니다. 시장이 '지금은 금리가 높지만 앞으로는 경기가 나빠져 금리를 내릴 것'이라고 본다는 뜻이라, 과거에는 경기 침체에 앞서 나타난 경우가 많았습니다. 다만 역전이 나타난 뒤 침체가 언제 오는지는 경우마다 달랐고, 항상 맞는 신호도 아닙니다.</p><h2 id="s5">금리와 주식은 어떤 관계일까</h2><p>금리가 오르면 기업은 돈을 빌리는 비용이 늘고, 투자자는 위험한 주식 대신 안전한 채권으로도 괜찮은 수익을 얻을 수 있게 됩니다. 특히 <b>먼 미래의 이익을 기대받는 성장주(기술주)</b>는 금리가 오를 때 더 크게 흔들리는 경향이 있습니다. 반대로 금리가 안정되거나 내려가면 주식에 우호적인 환경이 되는 경우가 많습니다.</p><h2 id="s6">금리 뉴스를 볼 때 체크할 것</h2><ol><li>기준금리가 바뀌었는지보다 '앞으로의 전망'이 어떻게 바뀌었는지</li><li>2년물 금리가 크게 움직였다면 시장이 기준금리 전망을 바꾼 것</li><li>10년물 금리 상승이 성장 기대 때문인지, 물가 걱정 때문인지</li><li>2년물과 10년물의 차이(역전 여부)가 넓어지는지 좁혀지는지</li></ol><div class="tip">미국 기준금리, 2년물·10년물 국채금리, 유럽중앙은행 금리는 <a href="https://market.bomnalnote.com">글로벌 마켓 한눈에</a>에서 매일 갱신되는 숫자와 추이 그래프로 볼 수 있습니다.</div><p>이 글은 정보 제공을 위한 것이며 투자 권유가 아닙니다.</p><section class="rel"><h2>함께 보면 좋은 글</h2><ul><li><a href="cpi-guide.html">CPI 발표 날 세계 증시가 출렁이는 이유 →</a></li><li><a href="dollar-index-guide.html">달러 지수로 보는 세계 돈의 흐름 →</a></li><li><a href="https://market.bomnalnote.com">글로벌 마켓 한눈에 →</a></li></ul></section>
+</article></main>
+<footer><div class="in"><nav><a href="../about.html">소개</a><a href="../notes/">글</a><a href="../#contact">문의</a><a href="../privacy.html">개인정보처리방침</a><a href="../terms.html">이용약관</a></nav><span>© 2026 봄날노트</span></div></footer>
+</body>
+</html>

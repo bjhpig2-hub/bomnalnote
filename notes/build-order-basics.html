@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>빌드 오더 읽는 법: &#x27;12 해처리&#x27;는 무슨 뜻일까 | 봄날노트</title>
+<meta name="description" content="스타크래프트 빌드 오더에 나오는 숫자와 기호를 읽는 법, 빌드를 바꿔야 할 때, 초보가 자주 하는 실수와 연습 방법을 정리했습니다.">
+<link rel="canonical" href="https://bomnalnote.com/notes/build-order-basics.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0d0c10">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0c10'/%3E%3Cg fill='%23ee6f8f'%3E%3Ccircle cx='32' cy='20' r='11'/%3E%3Ccircle cx='32' cy='20' r='11' transform='rotate(72 32 33)'/%3E%3Ccircle cx='32' cy='20' r='11' transform='rotate(144 32 33)'/%3E%3Ccircle cx='32' cy='20' r='11' transform='rotate(216 32 33)'/%3E%3Ccircle cx='32' cy='20' r='11' transform='rotate(288 32 33)'/%3E%3C/g%3E%3Ccircle cx='32' cy='33' r='5' fill='%23ffd98a'/%3E%3C/svg%3E">
+<meta property="og:type" content="article"><meta property="og:site_name" content="봄날노트">
+<meta property="og:title" content="빌드 오더 읽는 법: &#x27;12 해처리&#x27;는 무슨 뜻일까 | 봄날노트"><meta property="og:description" content="스타크래프트 빌드 오더에 나오는 숫자와 기호를 읽는 법, 빌드를 바꿔야 할 때, 초보가 자주 하는 실수와 연습 방법을 정리했습니다.">
+<meta property="og:url" content="https://bomnalnote.com/notes/build-order-basics.html"><meta property="og:image" content="https://bomnalnote.com/og.png"><meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "빌드 오더 읽는 법: '12 해처리'는 무슨 뜻일까", "description": "스타크래프트 빌드 오더에 나오는 숫자와 기호를 읽는 법, 빌드를 바꿔야 할 때, 초보가 자주 하는 실수와 연습 방법을 정리했습니다.", "inLanguage": "ko", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "mainEntityOfPage": "https://bomnalnote.com/notes/build-order-basics.html", "image": "https://bomnalnote.com/og.png", "author": {"@type": "Organization", "name": "봄날노트", "url": "https://bomnalnote.com/"}, "publisher": {"@type": "Organization", "name": "봄날노트", "url": "https://bomnalnote.com/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "봄날노트", "item": "https://bomnalnote.com/"}, {"@type": "ListItem", "position": 2, "name": "글", "item": "https://bomnalnote.com/notes/"}, {"@type": "ListItem", "position": 3, "name": "빌드 오더 읽는 법: '12 해처리'는 무슨 뜻일까", "item": "https://bomnalnote.com/notes/build-order-basics.html"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0d0c10;--bg2:#141218;--line:#25222b;--ink:#f3eee9;--mut:#a59d96;--pink:#f08aa6;--gold:#ffd98a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.85 "Noto Sans KR","Noto Sans",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip}
+h1,h2,h3{font-family:"Gowun Batang","Noto Serif",serif;font-weight:700;line-height:1.25;margin:0;text-wrap:balance}
+a{color:var(--pink);text-underline-offset:3px}a:focus-visible{outline:2px solid var(--pink);outline-offset:3px;border-radius:4px}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(5vw,16px)}
+header.top{position:sticky;top:0;z-index:10;background:rgba(13,12,16,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header.top .in{max-width:1120px;margin:0 auto;padding:0 max(5vw,16px);display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:"Gowun Batang",serif;font-weight:700;font-size:19px}
+.logo svg{width:24px;height:24px}
+header nav{display:flex;gap:18px;font-size:15px}header nav a{color:var(--mut);text-decoration:none}header nav a:hover{color:var(--ink)}
+@media(max-width:560px){header nav a.hide{display:none}}
+.crumb{font-size:14px;color:var(--mut);margin:34px 0 12px}.crumb a{color:var(--mut)}
+.cat{display:inline-block;font-size:13px;color:var(--pink);border:1px solid #4a2a35;border-radius:999px;padding:2px 12px;margin-bottom:14px}
+article h1{font-size:clamp(30px,5vw,42px)}
+.meta{color:var(--mut);font-size:14px;margin:14px 0 26px;display:flex;gap:14px;flex-wrap:wrap}
+.lead{font-size:18.5px;color:#ddd5ce}
+.toc{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:26px 0 8px;font-size:15px}
+.toc b{display:block;margin-bottom:6px;color:var(--mut);font-weight:500}.toc ol{margin:0;padding-left:1.2em}.toc a{color:var(--ink);text-decoration:none}.toc a:hover{color:var(--pink)}
+article h2{font-size:clamp(23px,3.2vw,28px);margin:44px 0 14px;scroll-margin-top:80px}
+article p{margin:0 0 16px}article ul,article ol{margin:0 0 18px;padding-left:1.3em}article li{margin:6px 0}
+article b{color:#fff}
+.tbl{overflow-x:auto;margin:6px 0 20px;border:1px solid var(--line);border-radius:12px}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--bg2);color:var(--mut);font-weight:500}tr:last-child td{border-bottom:0}
+.tip{background:linear-gradient(135deg,#2a1820,#17131a);border:1px solid #4a2a35;border-radius:14px;padding:16px 20px;margin:28px 0}
+.rel{border-top:1px solid var(--line);margin-top:40px;padding-top:24px}.rel h2{margin-top:0;font-size:22px}
+.rel ul{list-style:none;padding:0}.rel li{margin:10px 0}
+.list{display:grid;gap:14px;margin:26px 0 40px}
+.card{display:block;background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:20px 22px;text-decoration:none;color:var(--ink);transition:border-color .15s}
+.card:hover{border-color:#4a2a35}.card h2{font-size:22px;margin:6px 0 8px}.card p{margin:0;color:var(--mut);font-size:15.5px}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 44px;font-size:14px;color:var(--mut)}
+footer .in{max-width:1120px;margin:0 auto;padding:0 max(5vw,16px);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}footer a{color:var(--mut);text-decoration:none}footer a:hover{color:var(--ink)}
+</style>
+</head>
+<body>
+<header class="top"><div class="in"><a class="logo" href="../"><svg viewBox="0 0 64 64" aria-hidden="true"><g fill="#ee6f8f"><circle cx="32" cy="20" r="11"/><circle cx="32" cy="20" r="11" transform="rotate(72 32 33)"/><circle cx="32" cy="20" r="11" transform="rotate(144 32 33)"/><circle cx="32" cy="20" r="11" transform="rotate(216 32 33)"/><circle cx="32" cy="20" r="11" transform="rotate(288 32 33)"/></g><circle cx="32" cy="33" r="5" fill="#ffd98a"/><circle cx="32" cy="33" r="2.4" fill="#9c2f4a"/></svg><span>봄날노트</span></a>
+<nav><a class="hide" href="../about.html">소개</a><a class="hide" href="../#notes">노트</a><a href="../notes/">글</a><a href="../#contact">문의</a></nav></div></header>
+<main class="wrap"><nav class="crumb" aria-label="현재 위치"><a href="../">봄날노트</a> › <a href="./">글</a> › 스타크래프트</nav>
+<article><span class="cat">스타크래프트</span><h1>빌드 오더 읽는 법: &#x27;12 해처리&#x27;는 무슨 뜻일까</h1>
+<div class="meta"><span>봄날노트</span><span>2026년 12월 5일</span><span>읽는 데 약 3분</span></div>
+<p class="lead">공략을 찾아보면 '9 오버로드, 12 해처리, 11 풀, 10 가스' 같은 문장이 나옵니다. 처음 보면 암호 같지만, 규칙만 알면 누구나 따라 할 수 있습니다. 이 글은 빌드 오더를 읽는 법부터 실제 게임에서 빌드를 바꿔야 하는 순간까지 정리했습니다.</p>
+<nav class="toc" aria-label="목차"><b>목차</b><ol><li><a href="#s1">빌드 오더란?</a></li><li><a href="#s2">숫자는 인구수</a></li><li><a href="#s3">숫자가 줄어드는 이유</a></li><li><a href="#s4">화살표(→)와 &#x27;바로&#x27;의 의미</a></li><li><a href="#s5">빌드는 언제 바꿔야 할까?</a></li><li><a href="#s6">초보가 자주 하는 실수 5가지</a></li><li><a href="#s7">효과적인 연습법</a></li></ol></nav>
+<h2 id="s1">빌드 오더란?</h2><p>빌드 오더는 <b>게임 초반에 무엇을 어떤 순서로 만들지 적어 둔 계획표</b>입니다. 스타크래프트는 처음 몇 분 동안 자원이 아주 적기 때문에, 순서가 조금만 바뀌어도 병력이 늦거나 일꾼이 모자라게 됩니다. 그래서 오랫동안 검증된 순서를 그대로 따라 하는 것이 초보에게 가장 효율적인 방법입니다.</p><h2 id="s2">숫자는 인구수</h2><p>빌드 오더의 숫자는 화면 오른쪽 위에 보이는 <b>인구수(서플라이)</b>입니다. '12 해처리'는 인구수가 12가 되었을 때 해처리를 지으라는 뜻입니다. 그 사이에는 특별한 말이 없으면 <b>일꾼을 계속 생산</b>하면 됩니다.</p><ul><li>9 오버로드: 인구 9가 되면 오버로드 생산</li><li>12 해처리: 인구 12에 앞마당 해처리</li><li>11 풀: 인구 11에 스포닝풀</li><li>10 가스: 인구 10에 가스(익스트랙터)</li></ul><h2 id="s3">숫자가 줄어드는 이유</h2><p>저그 빌드에서 '12 → 11 → 10'처럼 숫자가 내려가는 걸 보고 헷갈리는 경우가 많습니다. 저그는 <b>드론이 건물로 변하기 때문에</b> 건물을 하나 지을 때마다 인구가 1씩 줄어듭니다. 그래서 12에 해처리를 지으면 11이 되고, 바로 스포닝풀을 지으면 10이 되는 식입니다. 숫자를 보이는 그대로 따라 하면 자연스럽게 맞아떨어집니다.</p><h2 id="s4">화살표(→)와 &#x27;바로&#x27;의 의미</h2><p>숫자 없이 화살표만 있는 단계는 <b>앞 단계가 끝나거나 필요한 자원이 모이는 즉시</b> 하라는 뜻입니다. 예를 들어 '사이버네틱스 코어 → 드라군 사거리 업그레이드'라면 코어가 완성되자마자 업그레이드를 누르면 됩니다. 이런 단계에서 머뭇거리면 몇 초씩 손해가 쌓이고, 그 손해가 중반 병력 차이로 이어집니다.</p><h2 id="s5">빌드는 언제 바꿔야 할까?</h2><p>빌드 오더는 상대가 평범하게 나온다는 가정으로 만들어진 계획입니다. 상대가 빠른 러시를 오면 계획을 버리고 막는 것이 먼저입니다. 그래서 <b>정찰</b>이 중요합니다. 보통 인구 9~12 사이에 일꾼 하나를 상대 진영으로 보내 다음을 확인합니다.</p><ul><li>스포닝풀이 아주 빨리 지어져 있다면(9풀 이하): 저글링 러시 대비, 앞마당보다 방어 건물과 병력 먼저</li><li>배럭이 두 개 이상 빨리 보인다면: 마린 러시 대비</li><li>가스를 일찍 캐고 일꾼이 적다면: 빠른 테크(다크 템플러, 뮤탈 등) 의심, 디텍터 준비</li><li>앞마당을 빨리 가져갔다면: 나도 확장하거나, 그 틈을 공격할 타이밍</li></ul><h2 id="s6">초보가 자주 하는 실수 5가지</h2><ol><li>빌드에 집중하느라 일꾼 생산을 멈춤. 본진 건물이 쉬는 순간이 가장 큰 손해입니다.</li><li>인구가 막힘. 서플라이·오버로드·파일런은 인구가 2~4칸 남았을 때 미리 짓습니다.</li><li>자원을 쌓아 둠. 미네랄이 500을 넘었다면 이미 무언가를 지었어야 합니다.</li><li>정찰을 안 하고 같은 빌드를 고집함. 상대가 러시를 오면 빌드보다 수비가 먼저입니다.</li><li>여러 빌드를 동시에 연습함. 한 빌드를 손에 익힐 때까지 반복하는 편이 훨씬 빠릅니다.</li></ol><h2 id="s7">효과적인 연습법</h2><p>처음에는 컴퓨터를 상대로 <b>같은 빌드를 5~10판 반복</b>하세요. 목표는 이기는 것이 아니라 순서를 보지 않고도 손이 먼저 움직이게 만드는 것입니다. 그다음 리플레이를 보면서 일꾼 수, 인구가 막힌 시간, 쌓인 자원을 확인하면 무엇을 고쳐야 할지 분명해집니다.</p><div class="tip"><a href="https://sc.bomnalnote.com">스타크래프트 빌드 도감</a>의 각 빌드는 이 글의 규칙대로 적혀 있습니다. 줄을 눌러 체크하며 따라 해 보세요.</div><section class="rel"><h2>함께 보면 좋은 글</h2><ul><li><a href="starcraft-race-guide.html">스타크래프트 처음 시작한다면: 어떤 종족부터? →</a></li><li><a href="https://sc.bomnalnote.com">스타크래프트 빌드 도감 →</a></li></ul></section>
+</article></main>
+<footer><div class="in"><nav><a href="../about.html">소개</a><a href="../notes/">글</a><a href="../#contact">문의</a><a href="../privacy.html">개인정보처리방침</a><a href="../terms.html">이용약관</a></nav><span>© 2026 봄날노트</span></div></footer>
+</body>
+</html>

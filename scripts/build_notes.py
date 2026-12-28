@@ -25,6 +25,8 @@ NOTES = NOTES2 + NOTES
 SITE = "https://bomnalnote.com/"
 DATE = "2026-12-05"
 TODAY = "2026-12-27"  # 목록·사이트맵에 쓰는 마지막 수정일
+CHANNELS = ["rank-the-planet", "your-brain-lies", "biet-doi-ban-do-viet"]  # 페이지는 build_channels.py가 만듭니다
+CH_DATE = "2026-12-28"
 def ko(d): return f"{d[:4]}년 {int(d[5:7])}월 {int(d[8:])}일"
 FAV = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0c10'/%3E"
        "%3Cg fill='%23ee6f8f'%3E%3Ccircle cx='32' cy='20' r='11'/%3E%3Ccircle cx='32' cy='20' r='11' transform='rotate(72 32 33)'/%3E%3Ccircle cx='32' cy='20' r='11' transform='rotate(144 32 33)'/%3E"
@@ -168,7 +170,8 @@ def about():
 <h2>무엇을 다루나요</h2>
 <ul><li><a href="https://sc.bomnalnote.com">스타크래프트 빌드 도감</a>: 브루드워(리마스터)를 처음 시작하는 사람을 위해 종족별 빌드 순서, 장점과 단점, 초보 팁, 용어 사전을 11개 언어로 정리합니다. 새 빌드가 꾸준히 추가됩니다.</li>
 <li><a href="https://market.bomnalnote.com">글로벌 마켓 한눈에</a>: 미국 금리, 물가, GDP, 실업률, 주요 환율을 공개 데이터에서 매일 자동으로 모으고, 주요국 증시를 비교합니다.</li>
-<li><a href="notes/">글</a>: 스타크래프트 입문, 경제 지표 읽는 법처럼 한 번 읽어 두면 오래 쓸 수 있는 내용을 정리합니다.</li></ul>
+<li><a href="notes/">글</a>: 스타크래프트 입문, 경제 지표 읽는 법처럼 한 번 읽어 두면 오래 쓸 수 있는 내용을 정리합니다.</li>
+<li><a href="channels/">유튜브 채널</a>: 나라별 숫자를 비교하는 Rank the Planet, 뇌 테스트를 푸는 Your Brain Lies, 지도로 베트남을 보는 Biệt Đội Bản Đồ Việt을 직접 만들어 운영합니다.</li></ul>
 <h2>어떻게 정리하나요</h2>
 <ul><li>어려운 용어는 풀어 쓰고, 따라 하기 쉬운 순서로 적습니다.</li>
 <li>경제 지표 숫자는 미국 세인트루이스 연방준비은행(FRED) 같은 공개 자료에서 가져오고, 각 숫자에 기준일과 출처를 함께 표시합니다.</li>
@@ -213,8 +216,8 @@ def main():
     (ROOT / "about.html").write_text(about(), encoding="utf-8", newline="\n")
     (ROOT / "terms.html").write_text(terms(), encoding="utf-8", newline="\n")
     (ROOT / "404.html").write_text(notfound(), encoding="utf-8", newline="\n")
-    urls = [("", "1.0", "weekly"), ("about.html", "0.6", "monthly"), ("notes/", "0.8", "weekly")] + [(f"notes/{n['slug']}.html", "0.8", "monthly") for n in NOTES] + [("privacy.html", "0.3", "yearly"), ("terms.html", "0.3", "yearly")]
-    MOD = {f"notes/{n['slug']}.html": n.get("updated", n.get("date", DATE)) for n in NOTES} | {"": TODAY, "notes/": TODAY}
+    urls = [("", "1.0", "weekly"), ("about.html", "0.6", "monthly"), ("notes/", "0.8", "weekly"), ("channels/", "0.8", "weekly")] + [(f"channels/{c}.html", "0.7", "monthly") for c in CHANNELS] + [(f"notes/{n['slug']}.html", "0.8", "monthly") for n in NOTES] + [("privacy.html", "0.3", "yearly"), ("terms.html", "0.3", "yearly")]
+    MOD = {f"notes/{n['slug']}.html": n.get("updated", n.get("date", DATE)) for n in NOTES} | {"": TODAY, "notes/": TODAY} | {u: CH_DATE for u in ["about.html", "privacy.html", "channels/"] + [f"channels/{c}.html" for c in CHANNELS]}
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(f"<url><loc>{SITE}{u}</loc><lastmod>{MOD.get(u, DATE)}</lastmod><changefreq>{c}</changefreq><priority>{p}</priority></url>" for u, p, c in urls) + "\n</urlset>\n"
     (ROOT / "sitemap.xml").write_text(xml, encoding="utf-8", newline="\n")
     print(f"글 {len(NOTES)}편, 사이트맵 {len(urls)}개 주소")
